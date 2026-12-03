@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="te">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111e19">
+  <meta name="description" content="గృహ ప్రవేశ ఆహ్వానం — శనివారం, 12 డిసెంబర్ 2026">
+  <title>గృహ ప్రవేశ ఆహ్వానం</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #111e19;
+      color: #fff0c9;
+      font: 1rem system-ui, sans-serif;
+    }
+
+    main {
+      width: min(100%, 34rem);
+      margin: auto;
+    }
+
+    .stage {
+      position: relative;
+      width: min(100%, 56.25svh);
+      aspect-ratio: 2 / 3;
+      margin: auto;
+      overflow: hidden;
+      background: #312414;
+    }
+
+    .art,
+    .doors {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .doors {
+      display: flex;
+      perspective: 850px;
+    }
+
+    .doors i {
+      width: 50%;
+      box-sizing: border-box;
+      border: 8px double #a87839;
+      background: repeating-linear-gradient(90deg, #4a2015, #67301d 14%, #4a2015 30%);
+      transition: transform .85s ease-in-out;
+    }
+
+    .doors i:first-child { transform-origin: left; }
+    .doors i:last-child { transform-origin: right; }
+    .opening .doors i:first-child { transform: rotateY(-100deg); }
+    .opening .doors i:last-child { transform: rotateY(100deg); }
+
+    button,
+    a {
+      min-height: 44px;
+      padding: .6rem 1.05rem;
+      border: 1px solid #e7b768;
+      border-radius: 2rem;
+      background: #283c30;
+      color: #fff0c9;
+      font: inherit;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    #open {
+      position: absolute;
+      z-index: 2;
+      inset: 26% 16% 17%;
+      display: grid;
+      place-items: end center;
+      padding-bottom: 15%;
+      border: 0;
+      border-radius: 4rem;
+      background: transparent;
+    }
+
+    #open span {
+      padding: .7rem 1rem;
+      border: 1px solid #edbd70;
+      border-radius: 2rem;
+      background: #182820;
+      box-shadow: 0 0 20px #f8b35570;
+      white-space: nowrap;
+    }
+
+    article {
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    .card-art {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    header,
+    .panel {
+      margin-bottom: 1rem;
+      padding: 1.1rem .8rem;
+      border: 1px solid #bb8e55;
+      border-radius: 1.2rem;
+      background: #20362b;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin: .45em 0;
+      line-height: 1.55;
+    }
+
+    h2 {
+      color: #f0c57b;
+      font-size: 1.2rem;
+    }
+
+    h3 {
+      color: #fff0c9;
+      font-size: 1.05rem;
+    }
+
+    .lunch-note {
+      margin: 1rem 0 0;
+      padding: .7rem .9rem;
+      border: 1px solid #e7b768;
+      border-radius: 2rem;
+      background: linear-gradient(90deg, #701720, #9b1f2c, #701720);
+      color: #fff0c9;
+      font-weight: 700;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .55rem;
+      margin-top: 1rem;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid #fff5df;
+      outline-offset: 3px;
+    }
+
+    [hidden] { display: none !important; }
+
+    @media (max-width: 420px) {
+      article { padding: 1rem .75rem; }
+      header,
+      .panel { padding: 1rem .7rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .doors i { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="stage" hidden>
+      <img class="art" src="poster.png" alt="">
+      <div class="doors" aria-hidden="true"><i></i><i></i></div>
+      <button id="open" type="button"><span>తలుపు తెరవండి</span></button>
+    </div>
+
+    <article tabindex="-1">
+      <img class="card-art" src="poster.png" alt="గృహ ప్రవేశ ఆహ్వాన పత్రిక">
+      <header>
+        <p>శ్రీ గణేశాయ నమః</p>
+        <h1>గృహ ప్రవేశ ఆహ్వానం</h1>
+        <p>విచ్చేసి ఆశీర్వదించండి</p>
+      </header>
+
+      <section class="panel">
+        <h2>శనివారం, 12 డిసెంబర్ 2026</h2>
+        <p>ఉదయం 8:15 గంటలకు గృహ ప్రవేశ ముహూర్తం</p>
+        <p>శ్రీ రమా సహిత సత్యనారాయణ స్వామి వారి వ్రతము</p>
+        <p class="lunch-note">అనంతరం మధ్యాహ్నం 12 గంటలకు భోజనానికి సాదరంగా ఆహ్వానిస్తున్నాము.</p>
+      </section>
+
+      <section class="panel">
+        <h2>మా గృహం</h2>
+        <p>కృష్ణా జిల్లా పోలీసు కార్యాలయ గేట్ ఎదురుగా,<br>పరాసుపేట, మచిలీపట్నం</p>
+        <div class="links">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Krishna%20District%20Police%20Office%2C%20Parasupeta%2C%20Machilipatnam"
+             target="_blank" rel="noopener">పోలీసు కార్యాలయం మ్యాప్</a>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>ఆహ్వానించువారు</h2>
+        <h3>శ్రీ వరుడు నిరంజనరావు</h3>
+        <h3>శ్రీమతి లోకేశ్వరి</h3>
+        <p>తమ కుమారులు</p>
+        <h3>ప్రేమ్ సాయి వర్ధన్</h3>
+        <h3>శ్యాండిల్య సాయి వర్ధన్</h3>
+      </section>
+
+      <button id="replay" type="button">మళ్లీ చూడండి</button>
+    </article>
+  </main>
+
+  <script>
+    const stage = document.querySelector(".stage");
+    const card = document.querySelector("article");
+    const openButton = document.querySelector("#open");
+
+    openButton.addEventListener("click", () => {
+      openButton.hidden = true;
+      stage.classList.add("opening");
+      const delay = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 850;
+
+      setTimeout(() => {
+        stage.hidden = true;
+        card.hidden = false;
+        card.focus();
+      }, delay);
+    });
+
+    document.querySelector("#replay").addEventListener("click", () => {
+      card.hidden = true;
+      stage.classList.remove("opening");
+      stage.hidden = false;
+      openButton.hidden = false;
+      openButton.focus();
+    });
+  </script>
+</body>
+</html>
+
+
